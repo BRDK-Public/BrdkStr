@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Library Version="1.12.0" SubType="ANSIC" xmlns="http://br-automation.co.at/AS/Library">
+  <Objects>
+    <Object Type="Package">documentation</Object>
+    <Object Type="File">BrdkSTR.typ</Object>
+    <Object Type="File">BrdkSTR.var</Object>
+    <Object Type="File">BrdkSTR.fun</Object>
+    <Object Type="File">BrdkStrAppendDintToA.c</Object>
+    <Object Type="File">BrdkStrAppendUdintToA.c</Object>
+    <Object Type="File">BrdkStrAToDint.c</Object>
+    <Object Type="File">BrdkStrAToDTStructure.c</Object>
+    <Object Type="File">BrdkStrAToReal.c</Object>
+    <Object Type="File">BrdkStrAToUdint.c</Object>
+    <Object Type="File">BrdkStrCat.c</Object>
+    <Object Type="File">BrdkStrCatAtChar.c</Object>
+    <Object Type="File">BrdkStrCharAt.c</Object>
+    <Object Type="File">BrdkStrCharCount.c</Object>
+    <Object Type="File">BrdkStrCmp.c</Object>
+    <Object Type="File">BrdkStrCpy.c</Object>
+    <Object Type="File">BrdkStrCrc32.c</Object>
+    <Object Type="File">BrdkStrDintLen.c</Object>
+    <Object Type="File">BrdkStrDintToA.c</Object>
+    <Object Type="File">BrdkStrDTStructureToA.c</Object>
+    <Object Type="File">BrdkStrEncode.c</Object>
+    <Object Type="File">BrdkStrFill.c</Object>
+    <Object Type="File">BrdkStrFillUp.c</Object>
+    <Object Type="File">BrdkStrIndexOf.c</Object>
+    <Object Type="File">BrdkStrInsertAtPos.c</Object>
+    <Object Type="File">BrdkStrIsAlphabet.c</Object>
+    <Object Type="File">BrdkStrIsDigit.c</Object>
+    <Object Type="File">BrdkStrIsEmpty.c</Object>
+    <Object Type="File">BrdkStrJoin.c</Object>
+    <Object Type="File">BrdkStrLen.c</Object>
+    <Object Type="File">BrdkStrMemClear.c</Object>
+    <Object Type="File">BrdkStrMemCmp.c</Object>
+    <Object Type="File">BrdkStrMemCpy.c</Object>
+    <Object Type="File">BrdkStrMemMove.c</Object>
+    <Object Type="File">BrdkStrMemSet.c</Object>
+    <Object Type="File">BrdkStrMove.c</Object>
+    <Object Type="File">BrdkStrNAToDint.c</Object>
+    <Object Type="File">BrdkStrNAToUdint.c</Object>
+    <Object Type="File">BrdkStrNCpy.c</Object>
+    <Object Type="File">BrdkStrNIsAlphabet.c</Object>
+    <Object Type="File">BrdkStrNIsDigit.c</Object>
+    <Object Type="File">BrdkStrRealToA.c</Object>
+    <Object Type="File">BrdkStrRemove.c</Object>
+    <Object Type="File">BrdkStrRepeat.c</Object>
+    <Object Type="File">BrdkStrReplace.c</Object>
+    <Object Type="File">BrdkStrReverse.c</Object>
+    <Object Type="File">BrdkStrReverseWords.c</Object>
+    <Object Type="File">BrdkStrSearch.c</Object>
+    <Object Type="File">BrdkStrSlice.c</Object>
+    <Object Type="File">BrdkStrSplit.c</Object>
+    <Object Type="File">BrdkStrSubDintSearch.c</Object>
+    <Object Type="File">BrdkStrSubStr.c</Object>
+    <Object Type="File">BrdkStrSubStrSearch.c</Object>
+    <Object Type="File">BrdkStrToDec.c</Object>
+    <Object Type="File">BrdkStrToHex.c</Object>
+    <Object Type="File">BrdkStrToLowerCase.c</Object>
+    <Object Type="File">BrdkStrToUpperCase.c</Object>
+    <Object Type="File">BrdkStrToUpperCaseWords.c</Object>
+    <Object Type="File">BrdkStrTrim.c</Object>
+    <Object Type="File">BrdkStrUdintLen.c</Object>
+    <Object Type="File">BrdkStrUdintToA.c</Object>
+    <Object Type="File">BrdkStrWord.c</Object>
+    <Object Type="File">BrdkSTR_func.h</Object>
+    <Object Type="File">BrdkSTR_func.c</Object>
+    <Object Type="File" Description="BrdkSTR change log">CHANGELOG</Object>
+    <Object Type="File" Description="BrdkSTR license">LICENSE</Object>
+  </Objects>
+  <Dependencies>
+    <Dependency ObjectName="astime" />
+  </Dependencies>
+</Library>

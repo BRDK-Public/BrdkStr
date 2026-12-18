@@ -1,0 +1,5 @@
+#include <BrdkSTR_func.h>
+
+unsigned char BrdkStrIsEmpty(unsigned long pString) {
+	return ((char*)pString)[0] == BRDK_STR_ASCII_NULL;
+}
